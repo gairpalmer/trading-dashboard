@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T06:01:38.427390",
+  "generated": "2026-12-16T06:01:55.580942",
   "initial_equity": 32225.0,
   "open_trades": [
     {
@@ -28,14 +28,14 @@
       "ib_target_order_id": 8409.0,
       "exit_reason": null,
       "notes": null,
-      "last_price": 431.93,
-      "unrealized_pnl": 649.02,
-      "unrealized_r": 0.78,
+      "last_price": 432.54,
+      "unrealized_pnl": 657.56,
+      "unrealized_r": 0.79,
       "risk_amount": 829.13,
-      "days_held": 20
+      "days_held": 21
     }
   ],
-  "total_unrealized_pnl": 649.02,
+  "total_unrealized_pnl": 657.56,
   "pending_trades": [],
   "closed_trades": [
     {
@@ -2759,27 +2759,21 @@
     "avg_r": -0.01,
     "profit_factor": 1.0,
     "total_pnl": -61.28,
-    "current_equity": 31574.37,
+    "current_equity": 31440.29,
     "max_drawdown": -0.1488,
     "sharpe_approx": -0.05
   },
   "status": "Live",
   "last_run": {
-    "timestamp": "2026-12-15T06:01:37.510059",
-    "trading_date": "2026-12-14",
+    "timestamp": "2026-12-16T06:01:54.537417",
+    "trading_date": "2026-12-15",
     "mode": "LIVE",
     "ib_connected": true,
-    "equity": 31574.371259700492,
+    "equity": 31440.290798231814,
     "entries_planned": 0,
     "entries_placed": 0,
-    "stop_updates": [
-      {
-        "ticker": "APP",
-        "old_stop": 418.13,
-        "new_stop": 420.66
-      }
-    ],
-    "stops_applied": 1,
+    "stop_updates": [],
+    "stops_applied": 0,
     "exits_detected": [],
     "discrepancies": [
       "IB has position in CEG (qty=-9) not in ledger"
@@ -2789,17 +2783,68 @@
   },
   "watchlist": [
     {
+      "ticker": "AMD",
+      "has_position": false,
+      "last_close": 415.79,
+      "last_date": "2026-12-15",
+      "legs": [
+        {
+          "name": "leg_ema_pullback",
+          "s1_valid": false,
+          "s2_details": {
+            "variant": "ema_pullback",
+            "ema_dist_pct": -6.7,
+            "at_ema": true,
+            "breakout": false,
+            "was_above_nago": false
+          },
+          "s2_fired": false,
+          "signal": false
+        },
+        {
+          "name": "leg_higher_low_shakeout",
+          "s1_valid": false,
+          "s2_details": {
+            "variant": "higher_low_shakeout",
+            "shakeout_ratio_yesterday": 0.34,
+            "shakeout_ratio_today": 0.13,
+            "shakeout_threshold": 1.0,
+            "had_shakeout_yesterday": false,
+            "today_is_shakeout": false,
+            "higher_low": false,
+            "confirm_close": true
+          },
+          "s2_fired": false,
+          "signal": false
+        }
+      ],
+      "elder": {
+        "has_data": true,
+        "macd_h_current": -0.6893,
+        "macd_h_prev": -1.2047,
+        "below_zero": true,
+        "rising": true,
+        "last_trough_bars_ago": 1,
+        "last_trough_val": -1.2047,
+        "shallower_trough": false,
+        "price_lower_low": false,
+        "potential_divergence": false,
+        "signal_today": true,
+        "regime_ok": false
+      }
+    },
+    {
       "ticker": "APP",
       "has_position": true,
-      "last_close": 431.93,
-      "last_date": "2026-12-14",
+      "last_close": 432.54,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": true,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": 7.06,
+            "ema_dist_pct": 6.48,
             "at_ema": false,
             "breakout": false,
             "was_above_nago": true
@@ -2812,13 +2857,13 @@
           "s1_valid": true,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.01,
-            "shakeout_ratio_today": 0.86,
+            "shakeout_ratio_yesterday": 0.86,
+            "shakeout_ratio_today": 0.24,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
             "higher_low": false,
-            "confirm_close": false
+            "confirm_close": true
           },
           "s2_fired": false,
           "signal": false
@@ -2826,11 +2871,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": 0.6632,
-        "macd_h_prev": 1.5099,
-        "below_zero": false,
+        "macd_h_current": -0.0899,
+        "macd_h_prev": 0.6632,
+        "below_zero": true,
         "rising": false,
-        "last_trough_bars_ago": 5,
+        "last_trough_bars_ago": 6,
         "last_trough_val": -3.2893,
         "shallower_trough": false,
         "price_lower_low": false,
@@ -2842,15 +2887,15 @@
     {
       "ticker": "CHTR",
       "has_position": false,
-      "last_close": 174.55,
-      "last_date": "2026-12-14",
+      "last_close": 173.47,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": true,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": 12.51,
+            "ema_dist_pct": 10.57,
             "at_ema": false,
             "breakout": false,
             "was_above_nago": true
@@ -2863,8 +2908,8 @@
           "s1_valid": true,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": -0.07,
-            "shakeout_ratio_today": 0.2,
+            "shakeout_ratio_yesterday": 0.2,
+            "shakeout_ratio_today": 0.32,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
@@ -2877,11 +2922,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": 2.2496,
-        "macd_h_prev": 2.7709,
+        "macd_h_current": 1.635,
+        "macd_h_prev": 2.2496,
         "below_zero": false,
         "rising": false,
-        "last_trough_bars_ago": 45,
+        "last_trough_bars_ago": 46,
         "last_trough_val": -0.3055,
         "shallower_trough": true,
         "price_lower_low": true,
@@ -2893,15 +2938,15 @@
     {
       "ticker": "COST",
       "has_position": false,
-      "last_close": 1036.56,
-      "last_date": "2026-12-14",
+      "last_close": 1011.81,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": true,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": -3.45,
+            "ema_dist_pct": -5.23,
             "at_ema": true,
             "breakout": false,
             "was_above_nago": false
@@ -2914,11 +2959,11 @@
           "s1_valid": true,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.98,
-            "shakeout_ratio_today": 0.95,
+            "shakeout_ratio_yesterday": 0.95,
+            "shakeout_ratio_today": 1.3,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
-            "today_is_shakeout": false,
+            "today_is_shakeout": true,
             "higher_low": false,
             "confirm_close": false
           },
@@ -2928,11 +2973,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": -10.0261,
-        "macd_h_prev": -8.4616,
+        "macd_h_current": -12.1903,
+        "macd_h_prev": -10.0261,
         "below_zero": true,
         "rising": false,
-        "last_trough_bars_ago": 9,
+        "last_trough_bars_ago": 10,
         "last_trough_val": -6.2187,
         "shallower_trough": false,
         "price_lower_low": false,
@@ -2944,66 +2989,15 @@
     {
       "ticker": "CPRT",
       "has_position": false,
-      "last_close": 32.72,
-      "last_date": "2026-12-14",
+      "last_close": 32.73,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": true,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": 5.85,
-            "at_ema": false,
-            "breakout": true,
-            "was_above_nago": true
-          },
-          "s2_fired": false,
-          "signal": false
-        },
-        {
-          "name": "leg_higher_low_shakeout",
-          "s1_valid": true,
-          "s2_details": {
-            "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.16,
-            "shakeout_ratio_today": 0.27,
-            "shakeout_threshold": 1.0,
-            "had_shakeout_yesterday": false,
-            "today_is_shakeout": false,
-            "higher_low": false,
-            "confirm_close": true
-          },
-          "s2_fired": false,
-          "signal": false
-        }
-      ],
-      "elder": {
-        "has_data": true,
-        "macd_h_current": 0.1383,
-        "macd_h_prev": 0.0122,
-        "below_zero": false,
-        "rising": true,
-        "last_trough_bars_ago": 6,
-        "last_trough_val": -0.5519,
-        "shallower_trough": false,
-        "price_lower_low": true,
-        "potential_divergence": false,
-        "signal_today": false,
-        "regime_ok": false
-      }
-    },
-    {
-      "ticker": "CSCO",
-      "has_position": false,
-      "last_close": 119.01,
-      "last_date": "2026-12-14",
-      "legs": [
-        {
-          "name": "leg_ema_pullback",
-          "s1_valid": true,
-          "s2_details": {
-            "variant": "ema_pullback",
-            "ema_dist_pct": 10.1,
+            "ema_dist_pct": 5.29,
             "at_ema": false,
             "breakout": false,
             "was_above_nago": true
@@ -3016,8 +3010,8 @@
           "s1_valid": true,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.33,
-            "shakeout_ratio_today": -0.21,
+            "shakeout_ratio_yesterday": 0.27,
+            "shakeout_ratio_today": 0.15,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
@@ -3030,32 +3024,32 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": 2.3983,
-        "macd_h_prev": 2.5761,
+        "macd_h_current": 0.2104,
+        "macd_h_prev": 0.1383,
         "below_zero": false,
-        "rising": false,
-        "last_trough_bars_ago": 15,
-        "last_trough_val": -0.5378,
-        "shallower_trough": true,
-        "price_lower_low": false,
+        "rising": true,
+        "last_trough_bars_ago": 7,
+        "last_trough_val": -0.5519,
+        "shallower_trough": false,
+        "price_lower_low": true,
         "potential_divergence": false,
         "signal_today": false,
         "regime_ok": false
       }
     },
     {
-      "ticker": "CTAS",
+      "ticker": "CSCO",
       "has_position": false,
-      "last_close": 220.56,
-      "last_date": "2026-12-14",
+      "last_close": 118.44,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": true,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": -0.78,
-            "at_ema": true,
+            "ema_dist_pct": 8.58,
+            "at_ema": false,
             "breakout": false,
             "was_above_nago": true
           },
@@ -3067,8 +3061,212 @@
           "s1_valid": true,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.12,
-            "shakeout_ratio_today": 0.55,
+            "shakeout_ratio_yesterday": -0.21,
+            "shakeout_ratio_today": 0.68,
+            "shakeout_threshold": 1.0,
+            "had_shakeout_yesterday": false,
+            "today_is_shakeout": false,
+            "higher_low": false,
+            "confirm_close": false
+          },
+          "s2_fired": false,
+          "signal": false
+        }
+      ],
+      "elder": {
+        "has_data": true,
+        "macd_h_current": 2.1063,
+        "macd_h_prev": 2.3983,
+        "below_zero": false,
+        "rising": false,
+        "last_trough_bars_ago": 16,
+        "last_trough_val": -0.5378,
+        "shallower_trough": true,
+        "price_lower_low": false,
+        "potential_divergence": false,
+        "signal_today": false,
+        "regime_ok": false
+      }
+    },
+    {
+      "ticker": "CTAS",
+      "has_position": false,
+      "last_close": 216.53,
+      "last_date": "2026-12-15",
+      "legs": [
+        {
+          "name": "leg_ema_pullback",
+          "s1_valid": true,
+          "s2_details": {
+            "variant": "ema_pullback",
+            "ema_dist_pct": -2.35,
+            "at_ema": true,
+            "breakout": false,
+            "was_above_nago": false
+          },
+          "s2_fired": false,
+          "signal": false
+        },
+        {
+          "name": "leg_higher_low_shakeout",
+          "s1_valid": true,
+          "s2_details": {
+            "variant": "higher_low_shakeout",
+            "shakeout_ratio_yesterday": 0.55,
+            "shakeout_ratio_today": 1.0,
+            "shakeout_threshold": 1.0,
+            "had_shakeout_yesterday": false,
+            "today_is_shakeout": false,
+            "higher_low": false,
+            "confirm_close": false
+          },
+          "s2_fired": false,
+          "signal": false
+        }
+      ],
+      "elder": {
+        "has_data": true,
+        "macd_h_current": -0.9641,
+        "macd_h_prev": -0.7114,
+        "below_zero": true,
+        "rising": false,
+        "last_trough_bars_ago": 3,
+        "last_trough_val": -0.8415,
+        "shallower_trough": true,
+        "price_lower_low": false,
+        "potential_divergence": false,
+        "signal_today": false,
+        "regime_ok": false
+      }
+    },
+    {
+      "ticker": "HD",
+      "has_position": false,
+      "last_close": 330.34,
+      "last_date": "2026-12-15",
+      "legs": [
+        {
+          "name": "leg_ema_pullback",
+          "s1_valid": true,
+          "s2_details": {
+            "variant": "ema_pullback",
+            "ema_dist_pct": -4.46,
+            "at_ema": true,
+            "breakout": false,
+            "was_above_nago": false
+          },
+          "s2_fired": false,
+          "signal": false
+        },
+        {
+          "name": "leg_higher_low_shakeout",
+          "s1_valid": true,
+          "s2_details": {
+            "variant": "higher_low_shakeout",
+            "shakeout_ratio_yesterday": 0.78,
+            "shakeout_ratio_today": 1.15,
+            "shakeout_threshold": 1.0,
+            "had_shakeout_yesterday": false,
+            "today_is_shakeout": true,
+            "higher_low": false,
+            "confirm_close": false
+          },
+          "s2_fired": false,
+          "signal": false
+        }
+      ],
+      "elder": {
+        "has_data": true,
+        "macd_h_current": -3.4834,
+        "macd_h_prev": -2.691,
+        "below_zero": true,
+        "rising": false,
+        "last_trough_bars_ago": 16,
+        "last_trough_val": -2.2122,
+        "shallower_trough": false,
+        "price_lower_low": false,
+        "potential_divergence": false,
+        "signal_today": false,
+        "regime_ok": false
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "has_position": false,
+      "last_close": 327.68,
+      "last_date": "2026-12-15",
+      "legs": [
+        {
+          "name": "leg_ema_pullback",
+          "s1_valid": false,
+          "s2_details": {
+            "variant": "ema_pullback",
+            "ema_dist_pct": -5.05,
+            "at_ema": true,
+            "breakout": false,
+            "was_above_nago": false
+          },
+          "s2_fired": false,
+          "signal": false
+        },
+        {
+          "name": "leg_higher_low_shakeout",
+          "s1_valid": false,
+          "s2_details": {
+            "variant": "higher_low_shakeout",
+            "shakeout_ratio_yesterday": 0.98,
+            "shakeout_ratio_today": 0.68,
+            "shakeout_threshold": 1.0,
+            "had_shakeout_yesterday": false,
+            "today_is_shakeout": false,
+            "higher_low": false,
+            "confirm_close": false
+          },
+          "s2_fired": false,
+          "signal": false
+        }
+      ],
+      "elder": {
+        "has_data": true,
+        "macd_h_current": -2.8498,
+        "macd_h_prev": -2.2473,
+        "below_zero": true,
+        "rising": false,
+        "last_trough_bars_ago": 7,
+        "last_trough_val": -1.0874,
+        "shallower_trough": false,
+        "price_lower_low": true,
+        "potential_divergence": false,
+        "signal_today": false,
+        "regime_ok": false
+      }
+    },
+    {
+      "ticker": "CDNS",
+      "has_position": false,
+      "last_close": 302.26,
+      "last_date": "2026-12-15",
+      "legs": [
+        {
+          "name": "leg_ema_pullback",
+          "s1_valid": false,
+          "s2_details": {
+            "variant": "ema_pullback",
+            "ema_dist_pct": -1.06,
+            "at_ema": true,
+            "breakout": false,
+            "was_above_nago": false
+          },
+          "s2_fired": false,
+          "signal": false
+        },
+        {
+          "name": "leg_higher_low_shakeout",
+          "s1_valid": false,
+          "s2_details": {
+            "variant": "higher_low_shakeout",
+            "shakeout_ratio_yesterday": 0.29,
+            "shakeout_ratio_today": 0.26,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
@@ -3081,12 +3279,12 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": -0.7114,
-        "macd_h_prev": -0.6764,
-        "below_zero": true,
+        "macd_h_current": 0.9741,
+        "macd_h_prev": 0.9779,
+        "below_zero": false,
         "rising": false,
-        "last_trough_bars_ago": 2,
-        "last_trough_val": -0.8415,
+        "last_trough_bars_ago": 6,
+        "last_trough_val": -0.7038,
         "shallower_trough": true,
         "price_lower_low": false,
         "potential_divergence": false,
@@ -3095,30 +3293,81 @@
       }
     },
     {
-      "ticker": "HD",
+      "ticker": "CRWD",
       "has_position": false,
-      "last_close": 339.63,
-      "last_date": "2026-12-14",
+      "last_close": 231.75,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
-          "s1_valid": true,
+          "s1_valid": false,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": -2.24,
+            "ema_dist_pct": -2.3,
             "at_ema": true,
             "breakout": false,
-            "was_above_nago": true
+            "was_above_nago": false
           },
           "s2_fired": false,
           "signal": false
         },
         {
           "name": "leg_higher_low_shakeout",
-          "s1_valid": true,
+          "s1_valid": false,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": -0.07,
+            "shakeout_ratio_yesterday": 0.35,
+            "shakeout_ratio_today": 0.33,
+            "shakeout_threshold": 1.0,
+            "had_shakeout_yesterday": false,
+            "today_is_shakeout": false,
+            "higher_low": false,
+            "confirm_close": true
+          },
+          "s2_fired": false,
+          "signal": false
+        }
+      ],
+      "elder": {
+        "has_data": true,
+        "macd_h_current": -0.6822,
+        "macd_h_prev": -0.2555,
+        "below_zero": true,
+        "rising": false,
+        "last_trough_bars_ago": 13,
+        "last_trough_val": -1.7882,
+        "shallower_trough": true,
+        "price_lower_low": true,
+        "potential_divergence": true,
+        "signal_today": false,
+        "regime_ok": false
+      }
+    },
+    {
+      "ticker": "CSX",
+      "has_position": false,
+      "last_close": 47.01,
+      "last_date": "2026-12-15",
+      "legs": [
+        {
+          "name": "leg_ema_pullback",
+          "s1_valid": false,
+          "s2_details": {
+            "variant": "ema_pullback",
+            "ema_dist_pct": -6.06,
+            "at_ema": true,
+            "breakout": false,
+            "was_above_nago": false
+          },
+          "s2_fired": false,
+          "signal": false
+        },
+        {
+          "name": "leg_higher_low_shakeout",
+          "s1_valid": false,
+          "s2_details": {
+            "variant": "higher_low_shakeout",
+            "shakeout_ratio_yesterday": 0.62,
             "shakeout_ratio_today": 0.78,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
@@ -3132,266 +3381,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": -2.691,
-        "macd_h_prev": -2.2301,
+        "macd_h_current": -0.5512,
+        "macd_h_prev": -0.4807,
         "below_zero": true,
         "rising": false,
         "last_trough_bars_ago": 15,
-        "last_trough_val": -2.2122,
-        "shallower_trough": false,
-        "price_lower_low": false,
-        "potential_divergence": false,
-        "signal_today": false,
-        "regime_ok": false
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "has_position": false,
-      "last_close": 332.67,
-      "last_date": "2026-12-14",
-      "legs": [
-        {
-          "name": "leg_ema_pullback",
-          "s1_valid": false,
-          "s2_details": {
-            "variant": "ema_pullback",
-            "ema_dist_pct": -4.11,
-            "at_ema": true,
-            "breakout": false,
-            "was_above_nago": true
-          },
-          "s2_fired": false,
-          "signal": false
-        },
-        {
-          "name": "leg_higher_low_shakeout",
-          "s1_valid": false,
-          "s2_details": {
-            "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.44,
-            "shakeout_ratio_today": 0.98,
-            "shakeout_threshold": 1.0,
-            "had_shakeout_yesterday": false,
-            "today_is_shakeout": false,
-            "higher_low": false,
-            "confirm_close": false
-          },
-          "s2_fired": false,
-          "signal": false
-        }
-      ],
-      "elder": {
-        "has_data": true,
-        "macd_h_current": -2.2473,
-        "macd_h_prev": -1.6176,
-        "below_zero": true,
-        "rising": false,
-        "last_trough_bars_ago": 6,
-        "last_trough_val": -1.0874,
-        "shallower_trough": false,
-        "price_lower_low": true,
-        "potential_divergence": false,
-        "signal_today": false,
-        "regime_ok": false
-      }
-    },
-    {
-      "ticker": "AMD",
-      "has_position": false,
-      "last_close": 408.5,
-      "last_date": "2026-12-14",
-      "legs": [
-        {
-          "name": "leg_ema_pullback",
-          "s1_valid": false,
-          "s2_details": {
-            "variant": "ema_pullback",
-            "ema_dist_pct": -8.98,
-            "at_ema": true,
-            "breakout": false,
-            "was_above_nago": false
-          },
-          "s2_fired": false,
-          "signal": false
-        },
-        {
-          "name": "leg_higher_low_shakeout",
-          "s1_valid": false,
-          "s2_details": {
-            "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.13,
-            "shakeout_ratio_today": 0.34,
-            "shakeout_threshold": 1.0,
-            "had_shakeout_yesterday": false,
-            "today_is_shakeout": false,
-            "higher_low": true,
-            "confirm_close": false
-          },
-          "s2_fired": false,
-          "signal": false
-        }
-      ],
-      "elder": {
-        "has_data": true,
-        "macd_h_current": -1.2047,
-        "macd_h_prev": -0.8458,
-        "below_zero": true,
-        "rising": false,
-        "last_trough_bars_ago": 2,
-        "last_trough_val": -1.0679,
-        "shallower_trough": false,
-        "price_lower_low": false,
-        "potential_divergence": false,
-        "signal_today": false,
-        "regime_ok": false
-      }
-    },
-    {
-      "ticker": "CDNS",
-      "has_position": false,
-      "last_close": 305.74,
-      "last_date": "2026-12-14",
-      "legs": [
-        {
-          "name": "leg_ema_pullback",
-          "s1_valid": false,
-          "s2_details": {
-            "variant": "ema_pullback",
-            "ema_dist_pct": -0.04,
-            "at_ema": true,
-            "breakout": true,
-            "was_above_nago": true
-          },
-          "s2_fired": true,
-          "signal": false
-        },
-        {
-          "name": "leg_higher_low_shakeout",
-          "s1_valid": false,
-          "s2_details": {
-            "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.24,
-            "shakeout_ratio_today": 0.29,
-            "shakeout_threshold": 1.0,
-            "had_shakeout_yesterday": false,
-            "today_is_shakeout": false,
-            "higher_low": true,
-            "confirm_close": true
-          },
-          "s2_fired": false,
-          "signal": false
-        }
-      ],
-      "elder": {
-        "has_data": true,
-        "macd_h_current": 0.9779,
-        "macd_h_prev": 0.6267,
-        "below_zero": false,
-        "rising": true,
-        "last_trough_bars_ago": 5,
-        "last_trough_val": -0.7038,
-        "shallower_trough": true,
-        "price_lower_low": false,
-        "potential_divergence": false,
-        "signal_today": false,
-        "regime_ok": false
-      }
-    },
-    {
-      "ticker": "CRWD",
-      "has_position": false,
-      "last_close": 227.34,
-      "last_date": "2026-12-14",
-      "legs": [
-        {
-          "name": "leg_ema_pullback",
-          "s1_valid": false,
-          "s2_details": {
-            "variant": "ema_pullback",
-            "ema_dist_pct": -4.4,
-            "at_ema": true,
-            "breakout": false,
-            "was_above_nago": true
-          },
-          "s2_fired": false,
-          "signal": false
-        },
-        {
-          "name": "leg_higher_low_shakeout",
-          "s1_valid": false,
-          "s2_details": {
-            "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.3,
-            "shakeout_ratio_today": 0.35,
-            "shakeout_threshold": 1.0,
-            "had_shakeout_yesterday": false,
-            "today_is_shakeout": false,
-            "higher_low": false,
-            "confirm_close": false
-          },
-          "s2_fired": false,
-          "signal": false
-        }
-      ],
-      "elder": {
-        "has_data": true,
-        "macd_h_current": -0.2555,
-        "macd_h_prev": 0.8806,
-        "below_zero": true,
-        "rising": false,
-        "last_trough_bars_ago": 12,
-        "last_trough_val": -1.7882,
-        "shallower_trough": true,
-        "price_lower_low": true,
-        "potential_divergence": true,
-        "signal_today": false,
-        "regime_ok": false
-      }
-    },
-    {
-      "ticker": "CSX",
-      "has_position": false,
-      "last_close": 47.87,
-      "last_date": "2026-12-14",
-      "legs": [
-        {
-          "name": "leg_ema_pullback",
-          "s1_valid": false,
-          "s2_details": {
-            "variant": "ema_pullback",
-            "ema_dist_pct": -4.94,
-            "at_ema": true,
-            "breakout": false,
-            "was_above_nago": false
-          },
-          "s2_fired": false,
-          "signal": false
-        },
-        {
-          "name": "leg_higher_low_shakeout",
-          "s1_valid": false,
-          "s2_details": {
-            "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.33,
-            "shakeout_ratio_today": 0.62,
-            "shakeout_threshold": 1.0,
-            "had_shakeout_yesterday": false,
-            "today_is_shakeout": false,
-            "higher_low": false,
-            "confirm_close": false
-          },
-          "s2_fired": false,
-          "signal": false
-        }
-      ],
-      "elder": {
-        "has_data": true,
-        "macd_h_current": -0.4807,
-        "macd_h_prev": -0.4166,
-        "below_zero": true,
-        "rising": false,
-        "last_trough_bars_ago": 14,
         "last_trough_val": -0.3275,
         "shallower_trough": false,
         "price_lower_low": true,
@@ -3403,18 +3397,18 @@
     {
       "ticker": "DASH",
       "has_position": false,
-      "last_close": 172.4,
-      "last_date": "2026-12-14",
+      "last_close": 167.88,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": false,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": 0.38,
-            "at_ema": false,
+            "ema_dist_pct": -2.04,
+            "at_ema": true,
             "breakout": false,
-            "was_above_nago": true
+            "was_above_nago": false
           },
           "s2_fired": false,
           "signal": false
@@ -3424,13 +3418,13 @@
           "s1_valid": false,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": -0.3,
-            "shakeout_ratio_today": 0.06,
+            "shakeout_ratio_yesterday": 0.06,
+            "shakeout_ratio_today": 0.67,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
-            "higher_low": true,
-            "confirm_close": true
+            "higher_low": false,
+            "confirm_close": false
           },
           "s2_fired": false,
           "signal": false
@@ -3438,11 +3432,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": 1.0366,
-        "macd_h_prev": 1.1035,
+        "macd_h_current": 0.6722,
+        "macd_h_prev": 1.0366,
         "below_zero": false,
         "rising": false,
-        "last_trough_bars_ago": 15,
+        "last_trough_bars_ago": 16,
         "last_trough_val": -2.2043,
         "shallower_trough": false,
         "price_lower_low": true,
@@ -3454,20 +3448,20 @@
     {
       "ticker": "DDOG",
       "has_position": false,
-      "last_close": 176.0,
-      "last_date": "2026-12-14",
+      "last_close": 187.03,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": false,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": -2.95,
+            "ema_dist_pct": 2.82,
             "at_ema": true,
             "breakout": true,
-            "was_above_nago": true
+            "was_above_nago": false
           },
-          "s2_fired": true,
+          "s2_fired": false,
           "signal": false
         },
         {
@@ -3475,8 +3469,8 @@
           "s1_valid": false,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.86,
-            "shakeout_ratio_today": 0.0,
+            "shakeout_ratio_yesterday": 0.0,
+            "shakeout_ratio_today": 0.25,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
@@ -3489,11 +3483,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": 2.5789,
-        "macd_h_prev": 2.7299,
+        "macd_h_current": 3.1509,
+        "macd_h_prev": 2.5789,
         "below_zero": false,
-        "rising": false,
-        "last_trough_bars_ago": 25,
+        "rising": true,
+        "last_trough_bars_ago": 26,
         "last_trough_val": -11.3282,
         "shallower_trough": false,
         "price_lower_low": true,
@@ -3505,18 +3499,18 @@
     {
       "ticker": "GLD",
       "has_position": false,
-      "last_close": 335.36,
-      "last_date": "2026-12-14",
+      "last_close": 339.13,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": false,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": -2.37,
+            "ema_dist_pct": -1.15,
             "at_ema": true,
-            "breakout": false,
-            "was_above_nago": true
+            "breakout": true,
+            "was_above_nago": false
           },
           "s2_fired": false,
           "signal": false
@@ -3526,13 +3520,13 @@
           "s1_valid": false,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.11,
-            "shakeout_ratio_today": 0.8,
+            "shakeout_ratio_yesterday": 0.8,
+            "shakeout_ratio_today": -0.2,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
-            "higher_low": false,
-            "confirm_close": false
+            "higher_low": true,
+            "confirm_close": true
           },
           "s2_fired": false,
           "signal": false
@@ -3540,11 +3534,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": 1.6472,
-        "macd_h_prev": 2.2302,
+        "macd_h_current": 1.4974,
+        "macd_h_prev": 1.6472,
         "below_zero": false,
         "rising": false,
-        "last_trough_bars_ago": 13,
+        "last_trough_bars_ago": 14,
         "last_trough_val": -3.4223,
         "shallower_trough": true,
         "price_lower_low": false,
@@ -3556,15 +3550,15 @@
     {
       "ticker": "GOOGL",
       "has_position": false,
-      "last_close": 266.59,
-      "last_date": "2026-12-14",
+      "last_close": 262.57,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": false,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": -5.83,
+            "ema_dist_pct": -6.6,
             "at_ema": true,
             "breakout": false,
             "was_above_nago": false
@@ -3577,12 +3571,12 @@
           "s1_valid": false,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.95,
-            "shakeout_ratio_today": 0.22,
+            "shakeout_ratio_yesterday": 0.22,
+            "shakeout_ratio_today": 0.43,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
-            "higher_low": true,
+            "higher_low": false,
             "confirm_close": false
           },
           "s2_fired": false,
@@ -3591,11 +3585,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": -0.4869,
-        "macd_h_prev": 0.1216,
+        "macd_h_current": -1.0399,
+        "macd_h_prev": -0.4869,
         "below_zero": true,
         "rising": false,
-        "last_trough_bars_ago": 15,
+        "last_trough_bars_ago": 16,
         "last_trough_val": -0.5303,
         "shallower_trough": true,
         "price_lower_low": true,
@@ -3607,15 +3601,15 @@
     {
       "ticker": "INTC",
       "has_position": false,
-      "last_close": 51.86,
-      "last_date": "2026-12-14",
+      "last_close": 51.32,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": false,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": -11.23,
+            "ema_dist_pct": -11.12,
             "at_ema": true,
             "breakout": false,
             "was_above_nago": false
@@ -3628,8 +3622,8 @@
           "s1_valid": false,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.08,
-            "shakeout_ratio_today": 0.62,
+            "shakeout_ratio_yesterday": 0.62,
+            "shakeout_ratio_today": 0.13,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
@@ -3642,11 +3636,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": 0.6894,
-        "macd_h_prev": 0.9474,
+        "macd_h_current": 0.5041,
+        "macd_h_prev": 0.6894,
         "below_zero": false,
         "rising": false,
-        "last_trough_bars_ago": 26,
+        "last_trough_bars_ago": 27,
         "last_trough_val": -3.9936,
         "shallower_trough": false,
         "price_lower_low": true,
@@ -3658,15 +3652,15 @@
     {
       "ticker": "NVDA",
       "has_position": false,
-      "last_close": 123.62,
-      "last_date": "2026-12-14",
+      "last_close": 119.22,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": false,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": -15.23,
+            "ema_dist_pct": -16.8,
             "at_ema": true,
             "breakout": false,
             "was_above_nago": false
@@ -3679,8 +3673,8 @@
           "s1_valid": false,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.17,
-            "shakeout_ratio_today": 0.4,
+            "shakeout_ratio_yesterday": 0.4,
+            "shakeout_ratio_today": 0.47,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
@@ -3693,11 +3687,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": -0.3538,
-        "macd_h_prev": -0.3162,
+        "macd_h_current": -0.5035,
+        "macd_h_prev": -0.3538,
         "below_zero": true,
         "rising": false,
-        "last_trough_bars_ago": 2,
+        "last_trough_bars_ago": 3,
         "last_trough_val": -0.4118,
         "shallower_trough": false,
         "price_lower_low": false,
@@ -3709,15 +3703,15 @@
     {
       "ticker": "QQQ",
       "has_position": false,
-      "last_close": 631.8,
-      "last_date": "2026-12-14",
+      "last_close": 626.53,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": false,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": -3.35,
+            "ema_dist_pct": -3.78,
             "at_ema": true,
             "breakout": false,
             "was_above_nago": false
@@ -3730,12 +3724,12 @@
           "s1_valid": false,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.05,
-            "shakeout_ratio_today": 0.51,
+            "shakeout_ratio_yesterday": 0.51,
+            "shakeout_ratio_today": 0.32,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
-            "higher_low": true,
+            "higher_low": false,
             "confirm_close": false
           },
           "s2_fired": false,
@@ -3744,11 +3738,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": 0.0915,
-        "macd_h_prev": 0.7685,
-        "below_zero": false,
+        "macd_h_current": -0.568,
+        "macd_h_prev": 0.0915,
+        "below_zero": true,
         "rising": false,
-        "last_trough_bars_ago": 15,
+        "last_trough_bars_ago": 16,
         "last_trough_val": -4.7649,
         "shallower_trough": true,
         "price_lower_low": true,
@@ -3760,15 +3754,15 @@
     {
       "ticker": "SMH",
       "has_position": false,
-      "last_close": 414.88,
-      "last_date": "2026-12-14",
+      "last_close": 409.58,
+      "last_date": "2026-12-15",
       "legs": [
         {
           "name": "leg_ema_pullback",
           "s1_valid": false,
           "s2_details": {
             "variant": "ema_pullback",
-            "ema_dist_pct": -6.92,
+            "ema_dist_pct": -7.4,
             "at_ema": true,
             "breakout": false,
             "was_above_nago": false
@@ -3781,12 +3775,12 @@
           "s1_valid": false,
           "s2_details": {
             "variant": "higher_low_shakeout",
-            "shakeout_ratio_yesterday": 0.02,
-            "shakeout_ratio_today": 0.51,
+            "shakeout_ratio_yesterday": 0.51,
+            "shakeout_ratio_today": 0.23,
             "shakeout_threshold": 1.0,
             "had_shakeout_yesterday": false,
             "today_is_shakeout": false,
-            "higher_low": true,
+            "higher_low": false,
             "confirm_close": false
           },
           "s2_fired": false,
@@ -3795,11 +3789,11 @@
       ],
       "elder": {
         "has_data": true,
-        "macd_h_current": 0.8074,
-        "macd_h_prev": 1.2533,
+        "macd_h_current": 0.3474,
+        "macd_h_prev": 0.8074,
         "below_zero": false,
         "rising": false,
-        "last_trough_bars_ago": 13,
+        "last_trough_bars_ago": 14,
         "last_trough_val": -3.3322,
         "shallower_trough": true,
         "price_lower_low": false,
@@ -3813,103 +3807,73 @@
     "regime_ok": false,
     "tickers": [
       {
-        "ticker": "CEG",
-        "last_close": 235.7,
-        "last_date": "2026-12-14",
-        "macd_h": -1.515,
+        "ticker": "AMD",
+        "last_close": 415.79,
+        "last_date": "2026-12-15",
+        "macd_h": -0.6893,
         "below_zero": true,
         "rising": true,
-        "shallower_trough": true,
-        "price_lower_low": true,
-        "div_forming": true,
+        "shallower_trough": false,
+        "price_lower_low": false,
+        "div_forming": false,
         "signal_today": true,
         "trough_bars_ago": 1,
+        "trough_val": -1.2047,
+        "score": 12,
+        "entry_price": 415.79,
+        "stop_price": 401.48,
+        "div_strength": 0.917
+      },
+      {
+        "ticker": "CEG",
+        "last_close": 242.28,
+        "last_date": "2026-12-15",
+        "macd_h": -0.7642,
+        "below_zero": true,
+        "rising": true,
+        "shallower_trough": true,
+        "price_lower_low": true,
+        "div_forming": true,
+        "signal_today": false,
+        "trough_bars_ago": 2,
         "trough_val": -1.8338,
-        "score": 16,
-        "entry_price": 235.7,
-        "stop_price": 224.75,
-        "div_strength": 0.559
-      },
-      {
-        "ticker": "JNJ",
-        "last_close": 259.54,
-        "last_date": "2026-12-14",
-        "macd_h": -1.6076,
-        "below_zero": true,
-        "rising": true,
-        "shallower_trough": true,
-        "price_lower_low": true,
-        "div_forming": true,
-        "signal_today": false,
-        "trough_bars_ago": 1,
-        "trough_val": -1.6848,
-        "score": 6
-      },
-      {
-        "ticker": "ORCL",
-        "last_close": 98.6,
-        "last_date": "2026-12-14",
-        "macd_h": -0.0893,
-        "below_zero": true,
-        "rising": true,
-        "shallower_trough": true,
-        "price_lower_low": true,
-        "div_forming": true,
-        "signal_today": false,
-        "trough_bars_ago": 4,
-        "trough_val": -0.8331,
         "score": 6
       },
       {
         "ticker": "ADSK",
-        "last_close": 225.81,
-        "last_date": "2026-12-14",
-        "macd_h": -2.5531,
+        "last_close": 216.88,
+        "last_date": "2026-12-15",
+        "macd_h": -3.0671,
         "below_zero": true,
         "rising": false,
         "shallower_trough": true,
         "price_lower_low": true,
         "div_forming": true,
         "signal_today": false,
-        "trough_bars_ago": 5,
+        "trough_bars_ago": 6,
         "trough_val": -2.3624,
         "score": 5
       },
       {
         "ticker": "BAC",
-        "last_close": 44.26,
-        "last_date": "2026-12-14",
-        "macd_h": -0.2333,
+        "last_close": 44.21,
+        "last_date": "2026-12-15",
+        "macd_h": -0.251,
         "below_zero": true,
         "rising": false,
         "shallower_trough": true,
         "price_lower_low": true,
         "div_forming": true,
         "signal_today": false,
-        "trough_bars_ago": 14,
+        "trough_bars_ago": 15,
         "trough_val": -0.0749,
         "score": 5
       },
       {
-        "ticker": "CRWD",
-        "last_close": 227.34,
-        "last_date": "2026-12-14",
-        "macd_h": -0.2555,
-        "below_zero": true,
-        "rising": false,
-        "shallower_trough": true,
-        "price_lower_low": true,
-        "div_forming": true,
-        "signal_today": false,
-        "trough_bars_ago": 12,
-        "trough_val": -1.7882,
-        "score": 5
-      },
-      {
-        "ticker": "CVX",
-        "last_close": 196.88,
-        "last_date": "2026-12-14",
-        "macd_h": -1.2224,
+        "ticker": "BKR",
+        "last_close": 43.62,
+        "last_date": "2026-12-15",
+        "macd_h": -0.1567,
         "below_zero": true,
         "rising": false,
         "shallower_trough": true,
@@ -3917,44 +3881,59 @@
         "div_forming": true,
         "signal_today": false,
         "trough_bars_ago": 16,
+        "trough_val": -0.2538,
+        "score": 5
+      },
+      {
+        "ticker": "CRWD",
+        "last_close": 231.75,
+        "last_date": "2026-12-15",
+        "macd_h": -0.6822,
+        "below_zero": true,
+        "rising": false,
+        "shallower_trough": true,
+        "price_lower_low": true,
+        "div_forming": true,
+        "signal_today": false,
+        "trough_bars_ago": 13,
+        "trough_val": -1.7882,
+        "score": 5
+      },
+      {
+        "ticker": "CVX",
+        "last_close": 191.42,
+        "last_date": "2026-12-15",
+        "macd_h": -1.8495,
+        "below_zero": true,
+        "rising": false,
+        "shallower_trough": true,
+        "price_lower_low": true,
+        "div_forming": true,
+        "signal_today": false,
+        "trough_bars_ago": 17,
         "trough_val": -1.8105,
         "score": 5
       },
       {
         "ticker": "GOOGL",
-        "last_close": 266.59,
-        "last_date": "2026-12-14",
-        "macd_h": -0.4869,
+        "last_close": 262.57,
+        "last_date": "2026-12-15",
+        "macd_h": -1.0399,
         "below_zero": true,
         "rising": false,
         "shallower_trough": true,
         "price_lower_low": true,
         "div_forming": true,
         "signal_today": false,
-        "trough_bars_ago": 15,
+        "trough_bars_ago": 16,
         "trough_val": -0.5303,
         "score": 5
       },
       {
-        "ticker": "XLE",
-        "last_close": 58.28,
-        "last_date": "2026-12-14",
-        "macd_h": -0.2389,
-        "below_zero": true,
-        "rising": false,
-        "shallower_trough": true,
-        "price_lower_low": true,
-        "div_forming": true,
-        "signal_today": false,
-        "trough_bars_ago": 14,
-        "trough_val": -0.5023,
-        "score": 5
-      },
-      {
-        "ticker": "XLF",
-        "last_close": 53.66,
-        "last_date": "2026-12-14",
-        "macd_h": -0.3315,
+        "ticker": "GS",
+        "last_close": 773.76,
+        "last_date": "2026-12-15",
+        "macd_h": -2.935,
         "below_zero": true,
         "rising": false,
         "shallower_trough": true,
@@ -3962,97 +3941,142 @@
         "div_forming": true,
         "signal_today": false,
         "trough_bars_ago": 5,
+        "trough_val": -1.333,
+        "score": 5
+      },
+      {
+        "ticker": "JNJ",
+        "last_close": 255.67,
+        "last_date": "2026-12-15",
+        "macd_h": -1.7101,
+        "below_zero": true,
+        "rising": false,
+        "shallower_trough": true,
+        "price_lower_low": true,
+        "div_forming": true,
+        "signal_today": false,
+        "trough_bars_ago": 2,
+        "trough_val": -1.6848,
+        "score": 5
+      },
+      {
+        "ticker": "ORCL",
+        "last_close": 108.32,
+        "last_date": "2026-12-15",
+        "macd_h": 0.7687,
+        "below_zero": false,
+        "rising": true,
+        "shallower_trough": true,
+        "price_lower_low": true,
+        "div_forming": true,
+        "signal_today": false,
+        "trough_bars_ago": 5,
+        "trough_val": -0.8331,
+        "score": 5
+      },
+      {
+        "ticker": "QQQ",
+        "last_close": 626.53,
+        "last_date": "2026-12-15",
+        "macd_h": -0.568,
+        "below_zero": true,
+        "rising": false,
+        "shallower_trough": true,
+        "price_lower_low": true,
+        "div_forming": true,
+        "signal_today": false,
+        "trough_bars_ago": 16,
+        "trough_val": -4.7649,
+        "score": 5
+      },
+      {
+        "ticker": "XLE",
+        "last_close": 56.96,
+        "last_date": "2026-12-15",
+        "macd_h": -0.4133,
+        "below_zero": true,
+        "rising": false,
+        "shallower_trough": true,
+        "price_lower_low": true,
+        "div_forming": true,
+        "signal_today": false,
+        "trough_bars_ago": 15,
+        "trough_val": -0.5023,
+        "score": 5
+      },
+      {
+        "ticker": "XLF",
+        "last_close": 52.81,
+        "last_date": "2026-12-15",
+        "macd_h": -0.4129,
+        "below_zero": true,
+        "rising": false,
+        "shallower_trough": true,
+        "price_lower_low": true,
+        "div_forming": true,
+        "signal_today": false,
+        "trough_bars_ago": 6,
         "trough_val": -0.079,
         "score": 5
       },
       {
         "ticker": "AXON",
-        "last_close": 392.09,
-        "last_date": "2026-12-14",
-        "macd_h": 8.6445,
+        "last_close": 391.94,
+        "last_date": "2026-12-15",
+        "macd_h": 7.4301,
         "below_zero": false,
         "rising": false,
         "shallower_trough": true,
         "price_lower_low": true,
         "div_forming": true,
         "signal_today": false,
-        "trough_bars_ago": 23,
+        "trough_bars_ago": 24,
         "trough_val": -11.0329,
         "score": 4
       },
       {
-        "ticker": "BKR",
-        "last_close": 44.62,
-        "last_date": "2026-12-14",
-        "macd_h": 0.0131,
-        "below_zero": false,
-        "rising": false,
-        "shallower_trough": true,
-        "price_lower_low": true,
-        "div_forming": true,
-        "signal_today": false,
-        "trough_bars_ago": 15,
-        "trough_val": -0.2538,
-        "score": 4
-      },
-      {
         "ticker": "CHTR",
-        "last_close": 174.55,
-        "last_date": "2026-12-14",
-        "macd_h": 2.2496,
+        "last_close": 173.47,
+        "last_date": "2026-12-15",
+        "macd_h": 1.635,
         "below_zero": false,
         "rising": false,
         "shallower_trough": true,
         "price_lower_low": true,
         "div_forming": true,
         "signal_today": false,
-        "trough_bars_ago": 45,
+        "trough_bars_ago": 46,
         "trough_val": -0.3055,
         "score": 4
       },
       {
         "ticker": "META",
-        "last_close": 659.14,
-        "last_date": "2026-12-14",
-        "macd_h": 6.8324,
+        "last_close": 657.72,
+        "last_date": "2026-12-15",
+        "macd_h": 5.6826,
         "below_zero": false,
         "rising": false,
         "shallower_trough": true,
         "price_lower_low": true,
         "div_forming": true,
         "signal_today": false,
-        "trough_bars_ago": 15,
+        "trough_bars_ago": 16,
         "trough_val": -2.9846,
         "score": 4
       },
       {
         "ticker": "NFLX",
-        "last_close": 59.41,
-        "last_date": "2026-12-14",
-        "macd_h": 0.3814,
+        "last_close": 58.57,
+        "last_date": "2026-12-15",
+        "macd_h": 0.2692,
         "below_zero": false,
         "rising": false,
         "shallower_trough": true,
         "price_lower_low": true,
         "div_forming": true,
         "signal_today": false,
-        "trough_bars_ago": 15,
+        "trough_bars_ago": 16,
         "trough_val": -0.368,
-        "score": 4
-      },
-      {
-        "ticker": "QQQ",
-        "last_close": 631.8,
-        "last_date": "2026-12-14",
-        "macd_h": 0.0915,
-        "below_zero": false,
-        "rising": false,
-        "shallower_trough": true,
-        "price_lower_low": true,
-        "div_forming": true,
-        "signal_today": false,
-        "trough_bars_ago": 15,
-        "trough_val": -4.7649,
         "score": 4
       }
     ]
